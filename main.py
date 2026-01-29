@@ -1,6 +1,6 @@
 class ToDoList:
     def __init__(self):
-        self.tasks = []  # List to store tasks
+        self.tasks = []  
 
     def add_task(self, task_name):
         if task_name == "":
@@ -28,7 +28,7 @@ class ToDoList:
                 status = "Completed" if task["completed"] else "Pending"
                 print(f"{index}. {task['task']} - {status}")
 
-# Main Program
+
 def main():
     todo_list = ToDoList()
     
