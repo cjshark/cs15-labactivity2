@@ -1,0 +1,29 @@
+1.)Explain the overall design of your program and justify why you chose this particular class structure and set of user-defined methods.
+Answer:
+    The program is structured around a single class, ToDoList, which is responsible for managing tasks. 
+The class encapsulates task data (name and completion status) in a list of dictionaries, 
+providing a simple way to store and manipulate tasks. Methods such as add_task(), complete_task(), 
+delete_task(), and show_tasks() are defined to manage tasks. This design ensures the program is modular 
+and easy to maintain, as all task-related functionality is contained within one class, allowing for clear 
+organization and potential future extensions without affecting the core logic.
+
+2.) Describe how user input is handled in your program and discuss the role of exception handling (try–except) in preventing incorrect or unexpected behavior.
+Answer:
+    User input is handled by presenting a menu of options for the user to choose from. Each input is 
+validated to ensure the program handles invalid data gracefully. For example, when the user provides 
+a non-numeric value for a menu option or task number, the program catches these errors using exception
+handling (e.g., ValueError for invalid inputs and IndexError for out-of-range task indices). This prevents
+the program from crashing and instead provides a helpful error message, improving the user experience by guiding them to provide valid input.
+
+3.) Identify one limitation of your current implementation and explain how it could be improved using additional OOP concepts or better error handling.
+Answer: 
+    A key limitation of the current implementation is that the task list is not saved between sessions. 
+Every time the program is run, the list of tasks starts empty, and any changes made during the session 
+are lost once the program ends. To improve this, the program could be modified to persist tasks to a file 
+(e.g., using JSON). This would allow tasks to be saved and loaded each time the program is run, ensuring that t
+he user’s task list remains intact across sessions and providing greater usability in the long term.
+
+
+
+
+
